@@ -31,10 +31,6 @@ The first run downloads roughly 337 MiB and prepares it under `data/`. An intern
 
 On the saved 1,000-image test split, the CNN reached **70.70% accuracy** and **0.7920 ROC AUC**, compared with a 50% majority-class baseline. Exact values can vary slightly across TensorFlow versions and hardware even with fixed seeds.
 
-## Limitations
-
-The model sees already-segmented cells from one benchmark collection. It does not detect cells in full microscope slides, has not been validated across clinics or devices, and is not suitable for diagnosis.
-
 ## Reference
 
 Rajaraman, S. et al. (2018). *Pre-trained convolutional neural networks as feature extractors toward improved malaria parasite detection in thin blood smear images*. PeerJ 6:e4568.
